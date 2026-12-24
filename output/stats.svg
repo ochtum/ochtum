@@ -23,7 +23,7 @@
   <text x="18" y="26" class="title">ochtum (Ochtum)</text>
   <text x="18" y="45" class="login">@ochtum</text>
   <circle cx="20" cy="66" r="3" fill="#809EC5" />
-  <text x="28" y="69" class="value">1,816 Contributions in 2026</text>
+  <text x="28" y="69" class="value">2,110 Contributions in 2026</text>
   <circle cx="20" cy="82" r="3" fill="#8085C5" />
   <text x="28" y="85" class="value">28 Public Repositories</text>
   <circle cx="20" cy="98" r="3" fill="#80B7C5" />
@@ -38,54 +38,56 @@
   <rect x="224" y="26" width="245" height="132" rx="4" fill="#37404E" fill-opacity="0.34" />
   <line x1="224" y1="158" x2="469" y2="158" stroke="#3C4C62" stroke-opacity="0.55" />
   <text x="475" y="161" class="axis">0</text>
-  <line x1="224" y1="152.26" x2="469" y2="152.26" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="155.26" class="axis">20</text>
-  <line x1="224" y1="146.52" x2="469" y2="146.52" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="149.52" class="axis">40</text>
-  <line x1="224" y1="140.78" x2="469" y2="140.78" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="143.78" class="axis">60</text>
-  <line x1="224" y1="135.04" x2="469" y2="135.04" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="138.04" class="axis">80</text>
-  <line x1="224" y1="129.3" x2="469" y2="129.3" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="132.3" class="axis">100</text>
-  <line x1="224" y1="123.57" x2="469" y2="123.57" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="126.57" class="axis">120</text>
-  <line x1="224" y1="117.83" x2="469" y2="117.83" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="120.83" class="axis">140</text>
-  <line x1="224" y1="112.09" x2="469" y2="112.09" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="115.09" class="axis">160</text>
-  <line x1="224" y1="106.35" x2="469" y2="106.35" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="109.35" class="axis">180</text>
-  <line x1="224" y1="100.61" x2="469" y2="100.61" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="103.61" class="axis">200</text>
-  <line x1="224" y1="94.87" x2="469" y2="94.87" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="97.87" class="axis">220</text>
-  <line x1="224" y1="89.13" x2="469" y2="89.13" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="92.13" class="axis">240</text>
-  <line x1="224" y1="83.39" x2="469" y2="83.39" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="86.39" class="axis">260</text>
-  <line x1="224" y1="77.65" x2="469" y2="77.65" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="80.65" class="axis">280</text>
-  <line x1="224" y1="71.91" x2="469" y2="71.91" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="74.91" class="axis">300</text>
-  <line x1="224" y1="66.17" x2="469" y2="66.17" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="69.17" class="axis">320</text>
-  <line x1="224" y1="60.43" x2="469" y2="60.43" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="63.43" class="axis">340</text>
-  <line x1="224" y1="54.7" x2="469" y2="54.7" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="57.7" class="axis">360</text>
-  <line x1="224" y1="48.96" x2="469" y2="48.96" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="51.96" class="axis">380</text>
-  <line x1="224" y1="43.22" x2="469" y2="43.22" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="46.22" class="axis">400</text>
-  <line x1="224" y1="37.48" x2="469" y2="37.48" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="40.48" class="axis">420</text>
-  <line x1="224" y1="31.74" x2="469" y2="31.74" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="34.74" class="axis">440</text>
+  <line x1="224" y1="152.5" x2="469" y2="152.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="155.5" class="axis">20</text>
+  <line x1="224" y1="147" x2="469" y2="147" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="150" class="axis">40</text>
+  <line x1="224" y1="141.5" x2="469" y2="141.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="144.5" class="axis">60</text>
+  <line x1="224" y1="136" x2="469" y2="136" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="139" class="axis">80</text>
+  <line x1="224" y1="130.5" x2="469" y2="130.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="133.5" class="axis">100</text>
+  <line x1="224" y1="125" x2="469" y2="125" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="128" class="axis">120</text>
+  <line x1="224" y1="119.5" x2="469" y2="119.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="122.5" class="axis">140</text>
+  <line x1="224" y1="114" x2="469" y2="114" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="117" class="axis">160</text>
+  <line x1="224" y1="108.5" x2="469" y2="108.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="111.5" class="axis">180</text>
+  <line x1="224" y1="103" x2="469" y2="103" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="106" class="axis">200</text>
+  <line x1="224" y1="97.5" x2="469" y2="97.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="100.5" class="axis">220</text>
+  <line x1="224" y1="92" x2="469" y2="92" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="95" class="axis">240</text>
+  <line x1="224" y1="86.5" x2="469" y2="86.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="89.5" class="axis">260</text>
+  <line x1="224" y1="81" x2="469" y2="81" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="84" class="axis">280</text>
+  <line x1="224" y1="75.5" x2="469" y2="75.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="78.5" class="axis">300</text>
+  <line x1="224" y1="70" x2="469" y2="70" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="73" class="axis">320</text>
+  <line x1="224" y1="64.5" x2="469" y2="64.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="67.5" class="axis">340</text>
+  <line x1="224" y1="59" x2="469" y2="59" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="62" class="axis">360</text>
+  <line x1="224" y1="53.5" x2="469" y2="53.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="56.5" class="axis">380</text>
+  <line x1="224" y1="48" x2="469" y2="48" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="51" class="axis">400</text>
+  <line x1="224" y1="42.5" x2="469" y2="42.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="45.5" class="axis">420</text>
+  <line x1="224" y1="37" x2="469" y2="37" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="40" class="axis">440</text>
+  <line x1="224" y1="31.5" x2="469" y2="31.5" stroke="#3C4C62" stroke-opacity="0.55" />
+  <text x="475" y="34.5" class="axis">460</text>
   <line x1="224" y1="26" x2="469" y2="26" stroke="#3C4C62" stroke-opacity="0.55" />
-  <text x="475" y="29" class="axis">460</text>
-  <path d="M 224 158 L 224 156.28 C 227.4 155.42 237.61 154.32 244.42 151.11 C 251.22 147.91 258.03 155.32 264.83 137.05 C 271.64 118.78 278.44 39.44 285.25 41.5 C 292.06 43.55 298.86 131.17 305.67 149.39 C 312.47 167.61 319.28 151.21 326.08 150.83 C 332.89 150.44 339.69 147.81 346.5 147.1 C 353.31 146.38 360.11 152.5 366.92 146.52 C 373.72 140.54 380.53 121.03 387.33 111.23 C 394.14 101.42 400.94 101.76 407.75 87.7 C 414.56 73.63 421.36 25.81 428.17 26.86 C 434.97 27.91 441.78 76.55 448.58 94.01 C 455.39 111.47 465.6 125.33 469 131.6 L 469 158 Z" fill="url(#area)" stroke="none" />
-  <path d="M 224 156.28 C 227.4 155.42 237.61 154.32 244.42 151.11 C 251.22 147.91 258.03 155.32 264.83 137.05 C 271.64 118.78 278.44 39.44 285.25 41.5 C 292.06 43.55 298.86 131.17 305.67 149.39 C 312.47 167.61 319.28 151.21 326.08 150.83 C 332.89 150.44 339.69 147.81 346.5 147.1 C 353.31 146.38 360.11 152.5 366.92 146.52 C 373.72 140.54 380.53 121.03 387.33 111.23 C 394.14 101.42 400.94 101.76 407.75 87.7 C 414.56 73.63 421.36 25.81 428.17 26.86 C 434.97 27.91 441.78 76.55 448.58 94.01 C 455.39 111.47 465.6 125.33 469 131.6" fill="none" stroke="#809EC5" stroke-width="2" />
+  <text x="475" y="29" class="axis">480</text>
+  <path d="M 224 158 L 224 156.35 C 227.4 155.53 237.61 154.47 244.42 151.4 C 251.22 148.33 258.03 155.43 264.83 137.93 C 271.64 120.42 278.44 44.38 285.25 46.35 C 292.06 48.32 298.86 132.29 305.67 149.75 C 312.47 167.21 319.28 151.49 326.08 151.13 C 332.89 150.76 339.69 148.24 346.5 147.55 C 353.31 146.86 360.11 153.1 366.92 147 C 373.72 140.9 380.53 130.55 387.33 110.98 C 394.14 91.4 400.94 42.68 407.75 29.58 C 414.56 16.47 421.36 22.79 428.17 32.33 C 434.97 41.86 441.78 71.33 448.58 86.78 C 455.39 102.22 465.6 118.63 469 125 L 469 158 Z" fill="url(#area)" stroke="none" />
+  <path d="M 224 156.35 C 227.4 155.53 237.61 154.47 244.42 151.4 C 251.22 148.33 258.03 155.43 264.83 137.93 C 271.64 120.42 278.44 44.38 285.25 46.35 C 292.06 48.32 298.86 132.29 305.67 149.75 C 312.47 167.21 319.28 151.49 326.08 151.13 C 332.89 150.76 339.69 148.24 346.5 147.55 C 353.31 146.86 360.11 153.1 366.92 147 C 373.72 140.9 380.53 130.55 387.33 110.98 C 394.14 91.4 400.94 42.68 407.75 29.58 C 414.56 16.47 421.36 22.79 428.17 32.33 C 434.97 41.86 441.78 71.33 448.58 86.78 C 455.39 102.22 465.6 118.63 469 125" fill="none" stroke="#809EC5" stroke-width="2" />
   <text x="224" y="171" class="xaxis" text-anchor="middle">25/12</text>
   <text x="264.83" y="171" class="xaxis" text-anchor="middle">26/02</text>
   <text x="305.67" y="171" class="xaxis" text-anchor="middle">26/04</text>
@@ -93,6 +95,6 @@
   <text x="387.33" y="171" class="xaxis" text-anchor="middle">26/08</text>
   <text x="428.17" y="171" class="xaxis" text-anchor="middle">26/10</text>
   <text x="469" y="171" class="xaxis" text-anchor="middle">26/12</text>
-  <text x="18" y="198" class="meta">Updated 2026-12-23 11:01 JST</text>
+  <text x="18" y="198" class="meta">Updated 2026-12-24 11:01 JST</text>
 </svg>
 
